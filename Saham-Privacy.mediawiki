@@ -1,5 +1,5 @@
 # Privacy Policy
-## Sahm Challenge (تحدي سهم)
+## Saham Challenge (تحدي سهم)
 
 **Effective Date:** October 28, 2026  
 **Last Updated:** October 28, 2026
@@ -82,8 +82,7 @@ Any revisions will be published on this page along with an updated "Last Updated
 
 If you have questions or concerns about this Privacy Policy, please contact us:
 
-**Application Name:** Sahm Challenge (تحدي سهم)  
-**Developer/Publisher:** Canvasmart  
-**Email:** [info@canvasmart.net](mailto:info@canvasmart.net)
+- Application Name: Saham Challenge (تحدي سهم)  
+- Developer/Publisher: Mohammad Almabadi
+- Email: info@canvasmart.net
 
-**Privacy Policy URL:** To be provided after publication.
