@@ -1,6 +1,6 @@
 # سياسة الخصوصية — تطبيق «حاسبة الضومنه»
 
-آخر تحديث: ٣٠ أكتوبر ٢٠٢٦
+آخر تحديث: ٢ نوفمبر ٢٠٢٦
 
 «حاسبة الضومنه» تطبيق يشتغل بالكامل على جهازك.
 
@@ -20,7 +20,7 @@
 
 # Privacy Policy — "حاسبة الضومنه (HasbaAldwmnh)"
 
-Last updated: October 30, 2026
+Last updated: November 2, 2026
 
 حاسبة الضومنه (HasbaAldwmnh) runs entirely on your device.
 
